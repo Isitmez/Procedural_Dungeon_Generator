@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="DungeonGenerator2">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/dist/DungeonGenerator/app/DungeonGenerator.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
